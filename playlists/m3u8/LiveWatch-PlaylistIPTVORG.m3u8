@@ -5,6 +5,8 @@ https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 #EXTINF:-1 group-title="BR – 24H",1001 NOITES [2]
 https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8
+#EXTINF:-1 group-title="BR – 24H INFANTIL",NICKONLINE BOB ESPONJA
+https://bob.x1colegal.com/hls/stream.m3u8
 #EXTINF:-1 group-title="BR – ABERTOS",COM BRASIL
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
 #EXTINF:-1 group-title="BR – ABERTOS",COM BRASIL [2]
@@ -25,8 +27,6 @@ https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 group-title="BR – ABERTOS" tvg-id="Rede.Brasil.HD.br" tvg-name="REDE BRASIL [2]",REDE BRASIL [2]
 http://170.84.165.204/REDEBRASIL/index.m3u8
-#EXTINF:-1 group-title="BR – ABERTOS" tvg-id="Rede.Brasil.HD.br" tvg-name="REDE BRASIL [3]",REDE BRASIL [3]
-https://cdn-tiva-video09-logicahost-com-br.smartbit.co/redebrasiloficial/redebrasiloficial/playlist.m3u8
 #EXTINF:-1 group-title="BR – ABERTOS",REDE CNT RIO DE JANEIRO
 http://170.83.49.66:8083/REDECNTHD/index.m3u8
 #EXTINF:-1 group-title="BR – ABERTOS",REDE CNT RIO DE JANEIRO [2]
@@ -41,12 +41,10 @@ https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 https://v4-slbps-sambavideos.akamaized.net/live/3282,8114,ec4b5a296d97fa99bf990662f5b4f8e1;base64np;Mc8VDxqNjXKCAf8!/amlst:Mc_tFgfGiHOdQXPB/chunklist_.m3u8
 #EXTINF:-1 group-title="BR – ABERTOS",REDE NGT
 https://isaocorp.cloudecast.com/ngt/index.m3u8
-#EXTINF:-1 group-title="BR – ABERTOS",REDE NGT [2]
-https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/ngt/index.m3u8
-#EXTINF:-1 group-title="BR – ABERTOS" tvg-id="São.Paulo/SP..Rede.TV.br" tvg-name="REDE PREMIUM TV",REDE PREMIUM TV
-https://cdn-tiva-stmv2-samcast-com-br.smartbit.co/leonardo9878/leonardo9878/playlist.m3u8
-#EXTINF:-1 group-title="BR – ABERTOS",TV CARIOCA
-https://cdn-tiva-video03-logicahost-com-br.smartbit.co/cariocainternacional1/cariocainternacional1/playlist.m3u8
+#EXTINF:-1 group-title="BR – ABERTOS",TV CAJUI WEB
+https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8
+#EXTINF:-1 group-title="BR – ABERTOS",TV CARAVELAS
+https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 #EXTINF:-1 group-title="BR – ABERTOS",TV CLUBE
 https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 #EXTINF:-1 group-title="BR – ABERTOS",TV CURUÇA
@@ -63,14 +61,10 @@ http://170.83.16.50/AXN/index.m3u8
 http://170.83.49.66:8083/AXNHD/index.m3u8
 #EXTINF:-1 group-title="BR – FILMES E SERIES",CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
-#EXTINF:-1 group-title="BR – FILMES E SERIES",CINDIE TV [2]
-https://d20xuwbyc4yoag.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/DistroTV-MuxIP-CINDIE/387.m3u8?ads.vf=grWTpG3NQNi
 #EXTINF:-1 group-title="BR – FILMES E SERIES",CLASSIQUE TV
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
 #EXTINF:-1 group-title="BR – FILMES E SERIES",GHOST TV
 https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8
-#EXTINF:-1 group-title="BR – FILMES E SERIES",SERIES CLASSIC
-https://cdn-tiva-video10-logicahost-com-br.smartbit.co/serieclassic/serieclassic/playlist.m3u8
 #EXTINF:-1 group-title="BR – FILMES E SERIES" tvg-id="Sony.br" tvg-name="SONY CHANNEL",SONY CHANNEL
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 group-title="BR – FILMES E SERIES" tvg-id="Sony.br" tvg-name="SONY CHANNEL [2]",SONY CHANNEL [2]
@@ -147,18 +141,12 @@ https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 http://45.177.114.115/ARTE1/index.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO" tvg-id="Arte.1.br" tvg-name="ARTE 1 [2]",ARTE 1 [2]
 http://170.83.16.50/ARTE_1/index.m3u8
-#EXTINF:-1 group-title="BR – ENTRETENIMENTO",AUGE TV
-https://cdn-tiva-video01-logicahost-com-br.smartbit.co/canalaugetv/canalaugetv/playlist.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 group-title="BR – ENTRETENIMENTO",BEM MELHOR
-https://cdn-tiva-video01-logicahost-com-br.smartbit.co/bemmelhor/bemmelhor/playlist.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",BLITSTV
 https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",CABO FRIO TV
 https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8
-#EXTINF:-1 group-title="BR – ENTRETENIMENTO",CANAL 25 JUNDIAI
-https://cdn-tiva-stream01-msolutionbrasil-com-br.smartbit.co/hls/canal25/live.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",CANAL 25 JUNDIAÍ
 https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",CANAL FDR
@@ -167,8 +155,6 @@ https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",CANAL RICOS
 https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8
-#EXTINF:-1 group-title="BR – ENTRETENIMENTO",CANAL START
-https://cdn-tiva-srv5-zcast-com-br.smartbit.co/canalstart/canalstart/playlist.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",CANAL UOL
 https://video24.mais.uol.com.br/live/6146.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",CATVE MASTER TV
@@ -188,8 +174,6 @@ http://189.14.239.62:1935/webtv/livestream1/playlist.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",CONEXÃO TV
 https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",DEMAIS TV
-https://cdn-tiva-stmv1-samcast-com-br.smartbit.co/demaistv6503/demaistv6503/playlist.m3u8
-#EXTINF:-1 group-title="BR – ENTRETENIMENTO",DEMAIS TV [2]
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",ELEMENTAL CHANNEL
 https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8
@@ -210,6 +194,8 @@ http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",GLOBOPLAY NOVELAS
 http://79.127.238.228:14455
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",GLOBOPLAY NOVELAS [2]
+http://79.127.238.228:14455/VIVA.ts
+#EXTINF:-1 group-title="BR – ENTRETENIMENTO",GLOBOPLAY NOVELAS [3]
 http://170.82.202.31/Viva/index.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO" tvg-id="GNT.br" tvg-name="GNT",GNT
 http://170.82.202.31/GNT/index.m3u8
@@ -219,8 +205,6 @@ https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",LABORAL TV
 https://tv.laboralsst.com.br/hls/stream.m3u8
-#EXTINF:-1 group-title="BR – ENTRETENIMENTO",LIDER TV
-https://cdn-tiva-video08-logicahost-com-br.smartbit.co/lidertvssp/lidertvssp/playlist.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",LOADING
 https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO" tvg-id="São.Paulo/SP..TV.Brasil.br" tvg-name="MBC BRASIL TV",MBC BRASIL TV
@@ -289,8 +273,6 @@ https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/pla
 https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",TV FUTURO
 https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8
-#EXTINF:-1 group-title="BR – ENTRETENIMENTO",TV GAZIN
-https://cdn-tiva-video09-logicahost-com-br.smartbit.co/tvgazin/tvgazin/playlist.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",TV GRANDE NATAL
 http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",TV GUARÁ
@@ -303,10 +285,8 @@ https://v8.ciclano.io:1443/tvinterlagos/_definst_/tvinterlagos/playlist.m3u8
 https://srv1.paineldevideo.com/liberdaderadioetv/liberdaderadioetv/playlist.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO" tvg-id="GMA.Life.TV.us2" tvg-name="TV LIFE AMERICA",TV LIFE AMERICA
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
-#EXTINF:-1 group-title="BR – ENTRETENIMENTO",TV MEIO
-https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/redemeio/index.m3u8
-#EXTINF:-1 group-title="BR – ENTRETENIMENTO",TV MON
-https://cdn-tiva-video10-logicahost-com-br.smartbit.co/tvmon/tvmon/playlist.m3u8
+#EXTINF:-1 group-title="BR – ENTRETENIMENTO" tvg-id="São.Paulo/SP..Mega.TV.br" tvg-name="TV MEGA BREJO",TV MEGA BREJO
+https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",TV NATAL
 http://185.228.163.146:8000/play/a01y/index.m3u8
 #EXTINF:-1 group-title="BR – ENTRETENIMENTO",TV PASSO FUNDO
@@ -553,6 +533,8 @@ https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
 http://45.177.114.115/REDE_GOSPEL/index.m3u8
 #EXTINF:-1 group-title="BR – RELIGIOSOS" tvg-id="São.Paulo/SP..Rede.Gospel.br" tvg-name="REDE GOSPEL [4]",REDE GOSPEL [4]
 http://170.83.49.66:8083/REDEGOSPELHD/index.m3u8
+#EXTINF:-1 group-title="BR – RELIGIOSOS" tvg-id="São.Paulo/SP..Rede.TV.br" tvg-name="REDE IMPACTO GOSPEL TV",REDE IMPACTO GOSPEL TV
+https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
 #EXTINF:-1 group-title="BR – RELIGIOSOS" tvg-id="São.Paulo/SP..Rede.21.br" tvg-name="REDE SECULO 21",REDE SECULO 21
 http://186.219.52.187/seculo21/index.m3u8
 #EXTINF:-1 group-title="BR – RELIGIOSOS" tvg-id="São.Paulo/SP..Rede.Vida.br" tvg-name="REDE VIDA",REDE VIDA
@@ -573,8 +555,6 @@ http://170.83.49.66:8083/RITHD/index.m3u8
 http://170.84.165.204/RIT_TV/index.m3u8
 #EXTINF:-1 group-title="BR – RELIGIOSOS" tvg-id="São.Paulo/SP..RIT.TV.br" tvg-name="RIT TV [5]",RIT TV [5]
 https://cdn-5.nxplay.com.br/RIT_TV/index.m3u8
-#EXTINF:-1 group-title="BR – RELIGIOSOS",TV ADORAR
-https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/tvadorar/index.m3u8
 #EXTINF:-1 group-title="BR – RELIGIOSOS",TV ALIANÇA CATARINENSE
 https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 #EXTINF:-1 group-title="BR – RELIGIOSOS" tvg-id="São.Paulo/SP...TV.Aparecida.(espelho).br" tvg-name="TV APARECIDA",TV APARECIDA
@@ -596,11 +576,11 @@ http://170.83.49.66:8083/EVANGELIZARHD/index.m3u8
 #EXTINF:-1 group-title="BR – RELIGIOSOS",TV EVANGELIZAR [3]
 http://186.219.52.187/tv_evangelizar/index.m3u8
 #EXTINF:-1 group-title="BR – RELIGIOSOS",TV EVANGELIZAR [4]
-https://cdn-tiva-tvevangelizar-brasilstream-com-br.smartbit.co/hls/tvevangelizar/index.m3u8
-#EXTINF:-1 group-title="BR – RELIGIOSOS",TV EVANGELIZAR [5]
 https://5f593df7851db.streamlock.net/evangelizar/tv/playlist.m3u8
 #EXTINF:-1 group-title="BR – RELIGIOSOS",TV GIDEOES
 https://streaming01.zas.media/gideoes/programacao/playlist.m3u8
+#EXTINF:-1 group-title="BR – RELIGIOSOS",TV MAANAIM
+https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 #EXTINF:-1 group-title="BR – RELIGIOSOS",TV PADRE CICERO
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
 #EXTINF:-1 group-title="BR – RELIGIOSOS",TV SOL COMUNIDADE
