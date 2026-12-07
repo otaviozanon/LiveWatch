@@ -48,13 +48,13 @@
 [LiveWatch]    830 canais BR
 [LiveWatch]    825 canais validos
 [LiveWatch] [+] streams.json
-[LiveWatch]    19266 registros
-[LiveWatch]    385 streams
+[LiveWatch]    19374 registros
+[LiveWatch]    377 streams
 [LiveWatch] [*] 64 grupos remapeados
-[LiveWatch] [-] 74 canais indesejados
-[LiveWatch] [*] 259 canais recategorizados
+[LiveWatch] [-] 68 canais indesejados
+[LiveWatch] [*] 257 canais recategorizados
 [LiveWatch] [*] 12 canais recategorizados (categorias)
-[LiveWatch] [-] 17 canais filtrados (grupo)
+[LiveWatch] [-] 16 canais filtrados (grupo)
 
 [LiveWatch] --- manotv ---
 [LiveWatch] [+] ManoTV.m3u (1/1)
@@ -67,11 +67,11 @@
 [LiveWatch] [-] 3 grupos excluidos
 [LiveWatch] [-] 22 canais filtrados (grupo)
 
-[LiveWatch] [i] Total combinado: 1386
-[LiveWatch] [*] 773 nomes normalizados
+[LiveWatch] [i] Total combinado: 1385
+[LiveWatch] [*] 772 nomes normalizados
 [LiveWatch] [-] 45 duplicatas URL
-[LiveWatch] [*] 324 conflitos renomeados
-[LiveWatch] [+] Final: 1341 canais
-[LiveWatch] [+] LiveWatch-PlaylistAll.m3u (1341 canais)
-[LiveWatch] [+] LiveWatch-PlaylistAll.m3u8 (1341 canais)
+[LiveWatch] [*] 323 conflitos renomeados
+[LiveWatch] [+] Final: 1340 canais
+[LiveWatch] [+] LiveWatch-PlaylistAll.m3u (1340 canais)
+[LiveWatch] [+] LiveWatch-PlaylistAll.m3u8 (1340 canais)
 [LiveWatch] [+] Playlist salva!
