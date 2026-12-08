@@ -44,15 +44,15 @@
 
 [LiveWatch] --- iptv-org ---
 [LiveWatch] [+] channels.json
-[LiveWatch]    32036 registros
-[LiveWatch]    830 canais BR
-[LiveWatch]    825 canais validos
+[LiveWatch]    32062 registros
+[LiveWatch]    831 canais BR
+[LiveWatch]    826 canais validos
 [LiveWatch] [+] streams.json
-[LiveWatch]    19374 registros
-[LiveWatch]    377 streams
-[LiveWatch] [*] 64 grupos remapeados
+[LiveWatch]    19052 registros
+[LiveWatch]    378 streams
+[LiveWatch] [*] 65 grupos remapeados
 [LiveWatch] [-] 68 canais indesejados
-[LiveWatch] [*] 257 canais recategorizados
+[LiveWatch] [*] 258 canais recategorizados
 [LiveWatch] [*] 12 canais recategorizados (categorias)
 [LiveWatch] [-] 16 canais filtrados (grupo)
 
@@ -67,11 +67,11 @@
 [LiveWatch] [-] 3 grupos excluidos
 [LiveWatch] [-] 22 canais filtrados (grupo)
 
-[LiveWatch] [i] Total combinado: 1385
-[LiveWatch] [*] 772 nomes normalizados
+[LiveWatch] [i] Total combinado: 1386
+[LiveWatch] [*] 773 nomes normalizados
 [LiveWatch] [-] 45 duplicatas URL
 [LiveWatch] [*] 323 conflitos renomeados
-[LiveWatch] [+] Final: 1340 canais
-[LiveWatch] [+] LiveWatch-PlaylistAll.m3u (1340 canais)
-[LiveWatch] [+] LiveWatch-PlaylistAll.m3u8 (1340 canais)
+[LiveWatch] [+] Final: 1341 canais
+[LiveWatch] [+] LiveWatch-PlaylistAll.m3u (1341 canais)
+[LiveWatch] [+] LiveWatch-PlaylistAll.m3u8 (1341 canais)
 [LiveWatch] [+] Playlist salva!
