@@ -4,7 +4,7 @@
 [EPG] Downloading IDs: epg_ripper_BR2.txt
 [EPG]   97 IDs found (via .txt)
 [EPG] Downloading IDs: epg_ripper_US2.txt
-[EPG]   792 IDs found (via .txt)
+[EPG]   793 IDs found (via .txt)
 [EPG] Downloading globetv EPG: brazil1.xml.gz
 [EPG]   ERROR downloading/parsing https://raw.githubusercontent.com/globetvapp/epg/main/Brazil/brazil1.xml.gz: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Brazil/brazil1.xml.gz
 [EPG] Downloading globetv EPG: brazil2.xml.gz
@@ -21,7 +21,7 @@
 [EPG]   ERROR downloading/parsing https://raw.githubusercontent.com/globetvapp/epg/main/Usa/usa3.xml.gz: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Usa/usa3.xml.gz
 [EPG] Downloading globetv EPG: usa4.xml.gz
 [EPG]   ERROR downloading/parsing https://raw.githubusercontent.com/globetvapp/epg/main/Usa/usa4.xml.gz: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Usa/usa4.xml.gz
-[EPG] Total IDs (epgshare + globetv): 1151
+[EPG] Total IDs (epgshare + globetv): 1152
 [LiveWatch] [i] EPG ativado
 
 [LiveWatch] --- brasil ---
@@ -44,11 +44,11 @@
 
 [LiveWatch] --- iptv-org ---
 [LiveWatch] [+] channels.json
-[LiveWatch]    32154 registros
+[LiveWatch]    32161 registros
 [LiveWatch]    831 canais BR
 [LiveWatch]    826 canais validos
 [LiveWatch] [+] streams.json
-[LiveWatch]    18933 registros
+[LiveWatch]    18950 registros
 [LiveWatch]    379 streams
 [LiveWatch] [*] 66 grupos remapeados
 [LiveWatch] [-] 68 canais indesejados
@@ -58,20 +58,20 @@
 
 [LiveWatch] --- manotv ---
 [LiveWatch] [+] ManoTV.m3u (1/1)
-[LiveWatch]    2015 entradas (6709 linhas)
-[LiveWatch] [*] 202 grupos remapeados
+[LiveWatch]    2013 entradas (6706 linhas)
+[LiveWatch] [*] 200 grupos remapeados
 [LiveWatch] [-] 1318 URLs bloqueadas
-[LiveWatch] [-] 212 canais indesejados
+[LiveWatch] [-] 210 canais indesejados
 [LiveWatch] [*] 460 canais recategorizados
 [LiveWatch] [*] 14 canais recategorizados (categorias)
 [LiveWatch] [-] 3 grupos excluidos
 [LiveWatch] [-] 22 canais filtrados (grupo)
 
 [LiveWatch] [i] Total combinado: 1387
-[LiveWatch] [*] 774 nomes normalizados
-[LiveWatch] [-] 45 duplicatas URL
-[LiveWatch] [*] 325 conflitos renomeados
-[LiveWatch] [+] Final: 1342 canais
-[LiveWatch] [+] LiveWatch-PlaylistAll.m3u (1342 canais)
-[LiveWatch] [+] LiveWatch-PlaylistAll.m3u8 (1342 canais)
+[LiveWatch] [*] 773 nomes normalizados
+[LiveWatch] [-] 44 duplicatas URL
+[LiveWatch] [*] 327 conflitos renomeados
+[LiveWatch] [+] Final: 1343 canais
+[LiveWatch] [+] LiveWatch-PlaylistAll.m3u (1343 canais)
+[LiveWatch] [+] LiveWatch-PlaylistAll.m3u8 (1343 canais)
 [LiveWatch] [+] Playlist salva!
