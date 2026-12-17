@@ -59,19 +59,19 @@
 [LiveWatch] --- manotv ---
 [LiveWatch] [+] ManoTV.m3u (1/1)
 [LiveWatch]    2013 entradas (6706 linhas)
-[LiveWatch] [*] 200 grupos remapeados
+[LiveWatch] [*] 201 grupos remapeados
 [LiveWatch] [-] 1318 URLs bloqueadas
-[LiveWatch] [-] 210 canais indesejados
-[LiveWatch] [*] 460 canais recategorizados
+[LiveWatch] [-] 208 canais indesejados
+[LiveWatch] [*] 461 canais recategorizados
 [LiveWatch] [*] 14 canais recategorizados (categorias)
 [LiveWatch] [-] 3 grupos excluidos
 [LiveWatch] [-] 22 canais filtrados (grupo)
 
-[LiveWatch] [i] Total combinado: 1417
-[LiveWatch] [*] 796 nomes normalizados
+[LiveWatch] [i] Total combinado: 1419
+[LiveWatch] [*] 797 nomes normalizados
 [LiveWatch] [-] 44 duplicatas URL
 [LiveWatch] [*] 349 conflitos renomeados
-[LiveWatch] [+] Final: 1373 canais
-[LiveWatch] [+] LiveWatch-PlaylistAll.m3u (1373 canais)
-[LiveWatch] [+] LiveWatch-PlaylistAll.m3u8 (1373 canais)
+[LiveWatch] [+] Final: 1375 canais
+[LiveWatch] [+] LiveWatch-PlaylistAll.m3u (1375 canais)
+[LiveWatch] [+] LiveWatch-PlaylistAll.m3u8 (1375 canais)
 [LiveWatch] [+] Playlist salva!
