@@ -48,11 +48,11 @@
 [LiveWatch]    832 canais BR
 [LiveWatch]    827 canais validos
 [LiveWatch] [+] streams.json
-[LiveWatch]    18773 registros
-[LiveWatch]    358 streams
+[LiveWatch]    18730 registros
+[LiveWatch]    356 streams
 [LiveWatch] [*] 59 grupos remapeados
 [LiveWatch] [-] 68 canais indesejados
-[LiveWatch] [*] 240 canais recategorizados
+[LiveWatch] [*] 238 canais recategorizados
 [LiveWatch] [*] 11 canais recategorizados (categorias)
 [LiveWatch] [-] 16 canais filtrados (grupo)
 
@@ -67,11 +67,11 @@
 [LiveWatch] [-] 3 grupos excluidos
 [LiveWatch] [-] 22 canais filtrados (grupo)
 
-[LiveWatch] [i] Total combinado: 1368
-[LiveWatch] [*] 756 nomes normalizados
+[LiveWatch] [i] Total combinado: 1366
+[LiveWatch] [*] 754 nomes normalizados
 [LiveWatch] [-] 44 duplicatas URL
-[LiveWatch] [*] 311 conflitos renomeados
-[LiveWatch] [+] Final: 1324 canais
-[LiveWatch] [+] LiveWatch-PlaylistAll.m3u (1324 canais)
-[LiveWatch] [+] LiveWatch-PlaylistAll.m3u8 (1324 canais)
+[LiveWatch] [*] 309 conflitos renomeados
+[LiveWatch] [+] Final: 1322 canais
+[LiveWatch] [+] LiveWatch-PlaylistAll.m3u (1322 canais)
+[LiveWatch] [+] LiveWatch-PlaylistAll.m3u8 (1322 canais)
 [LiveWatch] [+] Playlist salva!
