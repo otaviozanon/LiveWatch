@@ -26,56 +26,17 @@
 
 [LiveWatch] --- brasil ---
 [LiveWatch] [+] Buscando Ramys/Iptv-Brasil-2026
-[LiveWatch]    4 listas encontradas
-[LiveWatch] [+] CanaisBR01.m3u8 (1/4)
-[LiveWatch]    290222 entradas (580446 linhas)
-[LiveWatch] [+] CanaisBR02.m3u8 (2/4)
-[LiveWatch]    286526 entradas (573054 linhas)
-[LiveWatch] [+] CanaisBR03.m3u8 (3/4)
-[LiveWatch]    52290 entradas (104581 linhas)
-[LiveWatch] [+] CanaisBR04.m3u8 (4/4)
-[LiveWatch]    52290 entradas (104581 linhas)
-[LiveWatch] [-] 289350 grupos ignorados
-[LiveWatch] [-] 285733 grupos ignorados
-[LiveWatch] [-] 49888 grupos ignorados
-[LiveWatch] [-] 49888 grupos ignorados
-[LiveWatch] [*] 2999 grupos remapeados
-[LiveWatch] [-] 1317 canais indesejados
-[LiveWatch] [*] 4163 canais recategorizados
-[LiveWatch] [*] 816 canais recategorizados (categorias)
-[LiveWatch] [-] 15 grupos excluidos
-[LiveWatch] [-] 424 canais filtrados (grupo)
-
-[LiveWatch] --- iptv-org ---
-[LiveWatch] [+] channels.json
-[LiveWatch]    32310 registros
-[LiveWatch]    832 canais BR
-[LiveWatch]    827 canais validos
-[LiveWatch] [+] streams.json
-[LiveWatch]    18686 registros
-[LiveWatch]    332 streams
-[LiveWatch] [*] 56 grupos remapeados
-[LiveWatch] [-] 61 canais indesejados
-[LiveWatch] [*] 225 canais recategorizados
-[LiveWatch] [*] 11 canais recategorizados (categorias)
-[LiveWatch] [-] 16 canais filtrados (grupo)
-
-[LiveWatch] --- manotv ---
-[LiveWatch] [+] ManoTV.m3u (1/1)
-[LiveWatch]    2015 entradas (6706 linhas)
-[LiveWatch] [*] 202 grupos remapeados
-[LiveWatch] [-] 1318 URLs bloqueadas
-[LiveWatch] [-] 208 canais indesejados
-[LiveWatch] [*] 463 canais recategorizados
-[LiveWatch] [*] 16 canais recategorizados (categorias)
-[LiveWatch] [-] 3 grupos excluidos
-[LiveWatch] [-] 22 canais filtrados (grupo)
-
-[LiveWatch] [i] Total combinado: 5432
-[LiveWatch] [*] 2412 nomes normalizados
-[LiveWatch] [-] 37 duplicatas URL
-[LiveWatch] [*] 2603 conflitos renomeados
-[LiveWatch] [+] Final: 5395 canais
-[LiveWatch] [+] LiveWatch-PlaylistAll.m3u (5395 canais)
-[LiveWatch] [+] LiveWatch-PlaylistAll.m3u8 (5395 canais)
-[LiveWatch] [+] Playlist salva!
+Traceback (most recent call last):
+  File "/home/runner/work/LiveWatch/LiveWatch/scripts/merge.py", line 233, in <module>
+    main()
+  File "/home/runner/work/LiveWatch/LiveWatch/scripts/merge.py", line 188, in main
+    entries = fetch_profile_entries(sp)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/LiveWatch/LiveWatch/scripts/merge.py", line 111, in fetch_profile_entries
+    sources = discover_github_sources(github_repo, p.get("source_pattern", ""))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/LiveWatch/LiveWatch/scripts/core/fetcher.py", line 51, in discover_github_sources
+    resp.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/Ramys/Iptv-Brasil-2026/contents/
