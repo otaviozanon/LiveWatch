@@ -48,11 +48,11 @@
 
 [LiveWatch] --- iptv-org ---
 [LiveWatch] [+] channels.json
-[LiveWatch]    32310 registros
+[LiveWatch]    32311 registros
 [LiveWatch]    832 canais BR
 [LiveWatch]    827 canais validos
 [LiveWatch] [+] streams.json
-[LiveWatch]    18238 registros
+[LiveWatch]    18248 registros
 [LiveWatch]    332 streams
 [LiveWatch] [*] 56 grupos remapeados
 [LiveWatch] [-] 61 canais indesejados
@@ -62,7 +62,7 @@
 
 [LiveWatch] --- manotv ---
 [LiveWatch] [+] ManoTV.m3u (1/1)
-[LiveWatch]    2015 entradas (6706 linhas)
+[LiveWatch]    2015 entradas (6707 linhas)
 [LiveWatch] [*] 202 grupos remapeados
 [LiveWatch] [-] 1318 URLs bloqueadas
 [LiveWatch] [-] 208 canais indesejados
